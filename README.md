@@ -51,11 +51,18 @@ All sixteen decks were **authored by Ammar Hassan** for this course.
 
 ---
 
-## Lab manual
+## Labs
 
 The [lab manual](lab-manual.pdf) covers the full hands-on programme — Azure IoT Hub, IoT OSINT with Shodan, setting up and exploiting **OWASP IoTGoat** (scanning, backdoors, brute-force, firmware extraction, command injection, the secret developer page, CSRF/XSS), firmware analysis with binwalk / Firmware-Mod-Kit / ATTIFY, firmware emulation and remote code execution, and MAC-address interception with Burp Suite — all against intentionally vulnerable targets and publicly available vendor firmware.
 
 The lab manual was **prepared by Lab Engr. Hafiza Fareeha Jabeen** under the supervision of Ammar Hassan, and is reproduced here with that authorship credit retained.
+
+A couple of additional standalone lab worksheets are included under `labs/`:
+
+| Lab | Focus | File |
+|-----|-------|------|
+| Virtual CPS with CounterFit | Build a virtual light-sensor + LED nightlight CPS using Microsoft CounterFit (fake IoT hardware) and Python | [lab-counterfit-virtual-cps.pdf](labs/lab-counterfit-virtual-cps.pdf) |
+| MQTT traffic analysis | Capture and analyse cleartext MQTT traffic with Mosquitto + Wireshark, showing why unauthenticated MQTT leaks credentials | [lab-mqtt-traffic-analysis-wireshark.pdf](labs/lab-mqtt-traffic-analysis-wireshark.pdf) |
 
 ---
 
@@ -67,6 +74,7 @@ The lab manual was **prepared by Lab Engr. Hafiza Fareeha Jabeen** under the sup
 ├── lectures/                   # 16 lecture decks (PDF)
 ├── assignments/                # 3 assignment briefs (incl. the CEP)
 ├── lab-manual.pdf              # hands-on lab manual
+├── labs/                       # standalone lab worksheets
 └── LICENSE
 ```
 
@@ -90,7 +98,7 @@ All third-party tool names, logos, screenshots, figures and research results rep
 
 ## License
 
-The teaching materials **authored for this course** — the lecture decks, the course handout, the assignment briefs, and the lab manual (credited to Hafiza Fareeha Jabeen) — are released under the
+The teaching materials **authored for this course** — the lecture decks, the course handout, the assignment briefs, the standalone lab worksheets, and the lab manual (credited to Hafiza Fareeha Jabeen) — are released under the
 [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE) license —
 free to share and adapt for non-commercial use with attribution.
 
